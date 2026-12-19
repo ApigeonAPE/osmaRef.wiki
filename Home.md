@@ -1,6 +1,6 @@
 Welcome to the osmaRef wiki!
 
-## Q&A:
+## Q&A
 
 \- Why it's called "osmaRef"?
 
