@@ -4,7 +4,7 @@ Welcome to the osmaRef wiki!
 
 \- Why it's called "osmaRef"?
 
-\- The original project is called osmanthus. When I'm going to release the first version, osmaRef came up as it combined "osmanthus" and "referee".
+\- The original project is called osmanthus. When I'm going to release the first version, osmaRef came up as it combined "osmanthus" and "referee". The logo is from shape of osmanthus (Specifically, Osmanthus fragrans var. thunbergii Makino, "金桂" in Chinese.).
 
 ---
 
